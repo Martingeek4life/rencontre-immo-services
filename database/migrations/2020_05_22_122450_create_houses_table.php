@@ -13,20 +13,24 @@ class CreateHousesTable extends Migration
      */
     public function up()
     {
-        Schema::create('Immobiliers', function (Blueprint $table) {
+        Schema::create('Immobilierss', function (Blueprint $table) {
             $table->id();
             $table->string('ville');
             $table->string('quartier');
             $table->string('nom');
             $table->string('prenom');
             $table->string('phone');
+            $table->string('email');
             $table->string('superficie');
             $table->string('type');
             $table->string('objet');
             $table->string('description');
             $table->string('prix');
-            $table->string('photo');
+            $table->string('photos');
             $table->string('localisation');
+            $table->string('video');
+            $table->string('password');
+            $table->string('rue');
             $table->timestamps();
         });
     }
@@ -38,6 +42,6 @@ class CreateHousesTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('Immobiliers');
+        Schema::dropIfExists('Immobilierss');
     }
 }

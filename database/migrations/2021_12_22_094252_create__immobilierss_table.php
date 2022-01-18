@@ -4,7 +4,7 @@ use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-class CreateTerrainsTable extends Migration
+class CreateImmobilierssTable extends Migration
 {
     /**
      * Run the migrations.
@@ -13,16 +13,24 @@ class CreateTerrainsTable extends Migration
      */
     public function up()
     {
-        Schema::create('terrains', function (Blueprint $table) {
+        Schema::create('Immobilierss', function (Blueprint $table) {
             $table->id();
             $table->string('ville');
             $table->string('quartier');
+            $table->string('nom');
+            $table->string('prenom');
+            $table->string('phone');
+            $table->string('email');
+            $table->string('superficie');
+            $table->string('type');
+            $table->string('objet');
+            $table->string('description');
             $table->string('prix');
             $table->string('photos');
-            $table->string('userPhone');
-            $table->string('nature');
             $table->string('localisation');
-            $table->string('description');
+            $table->string('video');
+            $table->string('password');
+            $table->string('rue');
             $table->timestamps();
         });
     }
@@ -34,6 +42,6 @@ class CreateTerrainsTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('terrains');
+        Schema::dropIfExists('Immobilierss');
     }
 }

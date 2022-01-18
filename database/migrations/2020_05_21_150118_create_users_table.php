@@ -13,11 +13,21 @@ class CreateUsersTable extends Migration
      */
     public function up()
     {
-        Schema::create('users', function (Blueprint $table) {
+        Schema::create('techniciens', function (Blueprint $table) {
             $table->id();
-            $table->string('nom');
+            $table->string('ville');
             $table->string('telephone');
+            $table->string('email');
+            $table->string('nom');
+            $table->string('prenom');
+            $table->string('profession');
+            $table->string('photos');
+            $table->string('video');
             $table->string('password');
+            $table->string('quartier');
+            $table->string('rue');
+            $table->string('localisation');
+            $table->string('description');
             $table->timestamps();
         });
     }
@@ -29,6 +39,6 @@ class CreateUsersTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('users');
+        Schema::dropIfExists('techniciens');
     }
 }

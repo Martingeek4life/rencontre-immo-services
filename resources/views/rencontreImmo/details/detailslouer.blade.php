@@ -4,39 +4,39 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="icon" href="img/favicon.png" type="image/png">
-        <title>RencontreImmo</title>
+        <link rel="icon" href="img/logo_immos.png" type="image/png">
+        <title>Rencontre-immo-services</title>
         <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="/immos/public/css/bootstrap.css">
-        <link rel="stylesheet" href="/immos/public/vendors/linericon/style.css">
-        <link rel="stylesheet" href="/immos/public/css/font-awesome.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/owl-carousel/owl.carousel.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/lightbox/simpleLightbox.css">
-        <link rel="stylesheet" href="/immos/public/vendors/nice-select/css/nice-select.css">
-        <link rel="stylesheet" href="/immos/public/vendors/animate-css/animate.css">
-        <link rel="stylesheet" href="/immos/public/vendors/flaticon/flaticon.css">
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <link rel="stylesheet" href="vendors/linericon/style.css">
+        <link rel="stylesheet" href="css/font-awesome.min.css">
+        <link rel="stylesheet" href="vendors/owl-carousel/owl.carousel.min.css">
+        <link rel="stylesheet" href="vendors/lightbox/simpleLightbox.css">
+        <link rel="stylesheet" href="vendors/nice-select/css/nice-select.css">
+        <link rel="stylesheet" href="vendors/animate-css/animate.css">
+        <link rel="stylesheet" href="vendors/flaticon/flaticon.css">
         <!-- main css -->
-        <link rel="stylesheet" href="/immos/public/css/style.css">
-        <link rel="stylesheet" href="/immos/public/css/responsive.css">
-        <link rel="stylesheet" href="/immos/public/css/breadcrumb.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/breadcrumb.css">
 
         <!-- style pour recherche des immobiliers -->
-        <link rel="stylesheet" href="/immos/public/backup_style/fonts/icomoon/style.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/bootstrap.min.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/magnific-popup.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/jquery-ui.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/owl.carousel.min.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/owl.theme.default.min.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/bootstrap-datepicker.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/mediaelementplayer.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/animate.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/fonts/flaticon/font/flaticon.css">
-        <link rel="stylesheet" href="/immos/public/backup_style/css/fl-bigmug-line.css">
+        <link rel="stylesheet" href="backup_style/fonts/icomoon/style.css">
+        <link rel="stylesheet" href="backup_style/css/bootstrap.min.css">
+        <link rel="stylesheet" href="backup_style/css/magnific-popup.css">
+        <link rel="stylesheet" href="backup_style/css/jquery-ui.css">
+        <link rel="stylesheet" href="backup_style/css/owl.carousel.min.css">
+        <link rel="stylesheet" href="backup_style/css/owl.theme.default.min.css">
+        <link rel="stylesheet" href="backup_style/css/bootstrap-datepicker.css">
+        <link rel="stylesheet" href="backup_style/css/mediaelementplayer.css">
+        <link rel="stylesheet" href="backup_style/css/animate.css">
+        <link rel="stylesheet" href="backup_style/fonts/flaticon/font/flaticon.css">
+        <link rel="stylesheet" href="backup_style/css/fl-bigmug-line.css">
     
 
-        <link rel="stylesheet" href="/immos/public/backup_style/css/aos.css">
+        <link rel="stylesheet" href="backup_style/css/aos.css">
 
-        <link rel="stylesheet" href="/immos/public/backup_style/css/style.css">
+        <link rel="stylesheet" href="backup_style/css/style.css">
     </head>
     <body>
         

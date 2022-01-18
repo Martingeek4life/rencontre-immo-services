@@ -8,7 +8,7 @@ class Immobiliers extends Model
 {
     // Immobilier Model logic
 
-    protected $table = "Immobiliers";
+    protected $table = "Immobilierss";
     protected $fillable = [
             "ville", "quartier", "nom", "prenom", "phone", "superficie", "type", "objet", "description", "prix", "photos","localisation", "rue", "video", "password", "email"
         ];
@@ -46,7 +46,7 @@ class Immobiliers extends Model
             $tech = Immobiliers::where('objet', "pour vente")->where('type', $profession)->Where('localisation', $pays)->Where('ville', $ville)->Where('quartier', $quartier)->get();
         } 
         else {
-            $tech = Immobiliers::where('objet', "pour vente")->where('type', $profession)->Where('localisation', $pays)->Where('ville', $ville)->Where('quartier', $quartier)->Where('rue', $rue)->get();
+            $tech = Immobiliers::where('objet', "pour vente")->where('type', $profession)->Where('localisation', $pays)->Where('ville', $ville)->Where('quartier', $quartier)->get();
         }
         
         $tech = json_decode($tech, true);
@@ -65,7 +65,7 @@ class Immobiliers extends Model
             $tech = Immobiliers::where('objet', "pour location")->where('type', $profession)->Where('localisation', $pays)->Where('ville', $ville)->Where('quartier', $quartier)->get();
         } 
         else {
-            $tech = Immobiliers::where('objet', "pour location")->where('type', $profession)->Where('localisation', $pays)->Where('ville', $ville)->Where('quartier', $quartier)->Where('rue', $rue)->get();
+            $tech = Immobiliers::where('objet', "pour location")->where('type', $profession)->Where('localisation', $pays)->Where('ville', $ville)->Where('quartier', $quartier)->get();
         }
        
         $tech = json_decode($tech, true);
@@ -82,8 +82,26 @@ public static function getPub($login) {
         return $buyImmo;
     }
     public static function updateImmo($id, $ville , $quartier ,$nom,  $prenom, $phone , $superficie , $type, $objet, $description , $prix, $localisation, $rue, $password, $email) {
-        $buyImmo = Immobiliers::where('id', $id)->update(['ville' => $ville, 'localisation' => $localisation, 'quartier' => $quartier])->update(['nom' => $nom])->update(['prenom' => $prenom])->update(['phone' => $phone])->update(['type' => $type, 'objet' => $objet, 'description' => $description, 'prix' => $prix, 'rue' => $rue, 'password' => $password, 'email' => $email])->get();
-        return $buyImmo;
+        $buyImmo = Immobiliers::find($id);
+        $buyImmo->ville = $ville;
+        $buyImmo->localisation = $localisation;
+        $buyImmo->quartier = $quartier;
+        $buyImmo->nom = $nom;
+        $buyImmo->prenom = $prenom;
+        $buyImmo->phone = $phone;
+        $buyImmo->type = $type; 
+        $buyImmo->objet = $objet;
+        $buyImmo->description = $description;
+        $buyImmo->prix = $prix;
+        $buyImmo->rue = $rue;
+        $buyImmo->password = $password;
+        $buyImmo->email = $email;
+        $buyImmo->superficie = $superficie;
+        // dd($buyImmo);
+        $immo = $buyImmo;
+        $buyImmo->save();
+        // dd($buyImmo);
+        return $immo;
     }
     public static function getRentImmo() {
         $buyImmo = Immobiliers::where('objet', 'pour location')->get();

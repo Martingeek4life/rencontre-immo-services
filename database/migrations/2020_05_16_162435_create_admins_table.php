@@ -13,10 +13,15 @@ class CreateAdminsTable extends Migration
      */
     public function up()
     {
-        Schema::create('admins', function (Blueprint $table) {
+        Schema::create('messages', function (Blueprint $table) {
             $table->id();
-            $table->string('login');
-            $table->string('password');
+            $table->string('idService');
+            $table->string('phoneService');
+            $table->string('phoneClient');
+            $table->string('contenu');
+            $table->string('nomClient');
+            $table->string('professionClient');
+            $table->string('etat');
             $table->timestamps();
         });
     }
@@ -28,6 +33,6 @@ class CreateAdminsTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('admins');
+        Schema::dropIfExists('messages');
     }
 }

@@ -21,6 +21,7 @@
         <link rel="stylesheet" href="css/breadcrumb.css">
     </head>
     <body>
+    @csrf
         
         <!--================Header Menu Area =================-->
         <header class="header_area" style="background: url(/immos/public/img/banner/banner.jpg);">

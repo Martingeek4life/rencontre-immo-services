@@ -4,21 +4,40 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="icon" href="/immos/public/img/favicon.png" type="image/png">
-        <title>RencontreImmo</title>
+        <link rel="icon" href="http://rencontre-immo-services.herokuapp.com/img/logo_immos.png" type="image/png">
+        <title>Rencontre-immo-services</title>
         <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="/immos/public/css/bootstrap.css">
-        <link rel="stylesheet" href="/immos/public/vendors/linericon/style.css">
-        <link rel="stylesheet" href="/immos/public/css/font-awesome.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/owl-carousel/owl.carousel.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/lightbox/simpleLightbox.css">
-        <link rel="stylesheet" href="/immos/public/vendors/nice-select/css/nice-select.css">
-        <link rel="stylesheet" href="/immos/public/vendors/animate-css/animate.css">
-        <link rel="stylesheet" href="/immos/public/vendors/flaticon/flaticon.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/css/bootstrap.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/vendors/linericon/style.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/css/font-awesome.min.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/vendors/owl-carousel/owl.carousel.min.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/vendors/lightbox/simpleLightbox.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/vendors/nice-select/css/nice-select.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/vendors/animate-css/animate.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/vendors/flaticon/flaticon.css">
         <!-- main css -->
-        <link rel="stylesheet" href="/immos/public/css/style.css">
-        <link rel="stylesheet" href="/immos/public/css/responsive.css">
-        <link rel="stylesheet" href="/immos/public/css/breadcrumb.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/css/style.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/css/responsive.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/css/breadcrumb.css">
+
+        <!-- style pour recherche des immobiliers -->
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/fonts/icomoon/style.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/bootstrap.min.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/magnific-popup.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/jquery-ui.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/owl.carousel.min.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/owl.theme.default.min.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/bootstrap-datepicker.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/mediaelementplayer.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/animate.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/fonts/flaticon/font/flaticon.css">
+        <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/fl-bigmug-line.css">
+        <link href="//rawgithub.com/indrimuska/jquery-editable-select/master/dist/jquery-editable-select.min.css" rel="stylesheet">
+  
+  
+    <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/aos.css">
+
+    <link rel="stylesheet" href="http://rencontre-immo-services.herokuapp.com/backup_style/css/style.css">
         <link href="//rawgithub.com/indrimuska/jquery-editable-select/master/dist/jquery-editable-select.min.css" rel="stylesheet">
         <style>
 #regForm {
@@ -152,7 +171,7 @@ button:focus {
             	<nav class="navbar navbar-expand-lg navbar-light">
 					<div class="container">
 						<!-- Brand and toggle get grouped for better mobile display -->
-						<a class="navbar-brand logo_h" href="index.html"><img src="img/logo_immos.png" alt="" style="width: 200px;"><img src="img/logo_immos.png" alt="" style="width: 200px;"></a>
+						<a class="navbar-brand logo_h" href="accueil"><img src="http://rencontre-immo-services.herokuapp.com/img/logo_immos.png" alt="" style="width: 200px;"><img src="http://rencontre-immo-services.herokuapp.com/img/logo_immos.png" alt="" style="width: 200px;"></a>
 						<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 							<span class="icon-bar"></span>
 							<span class="icon-bar"></span>
@@ -194,6 +213,7 @@ button:focus {
     <?php foreach(Session::get('pub') as $key=>$value): ?>
         <div class="col-md-8">
             <form id="regForm">
+            @csrf
                 <h1 id="register">Modifiez les informations de votre immobilier</h1>
                 <!-- <div class="all-steps" id="all-steps"> <span class="step"><i class="fa fa-user"></i></span> <span class="step"><i class="fa fa-map-marker"></i></span> <span class="step"><i class="fa fa-shopping-bag"></i></span> <span class="step"><i class="fa fa-car"></i></span> <span class="step"><i class="fa fa-spotify"></i></span> <span class="step"><i class="fa fa-mobile-phone"></i></span> </div> -->
                 <div class="tab">

@@ -4,7 +4,7 @@ use Illuminate\Database\Migrations\Migration;
 use Illuminate\Database\Schema\Blueprint;
 use Illuminate\Support\Facades\Schema;
 
-class CreateTechnicienTable extends Migration
+class CreateTechniciensTable extends Migration
 {
     /**
      * Run the migrations.
@@ -13,14 +13,19 @@ class CreateTechnicienTable extends Migration
      */
     public function up()
     {
-        Schema::create('technicien', function (Blueprint $table) {
+        Schema::create('techniciens', function (Blueprint $table) {
             $table->id();
             $table->string('ville');
             $table->string('telephone');
+            $table->string('email');
             $table->string('nom');
             $table->string('prenom');
             $table->string('profession');
             $table->string('photos');
+            $table->string('video');
+            $table->string('password');
+            $table->string('quartier');
+            $table->string('rue');
             $table->string('localisation');
             $table->string('description');
             $table->timestamps();
@@ -34,6 +39,6 @@ class CreateTechnicienTable extends Migration
      */
     public function down()
     {
-        Schema::dropIfExists('technicien');
+        Schema::dropIfExists('techniciens');
     }
 }

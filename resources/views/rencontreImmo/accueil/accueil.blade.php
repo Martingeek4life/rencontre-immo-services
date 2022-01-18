@@ -5,7 +5,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <link rel="icon" href="img/logo_immos.png" type="image/png" style="width: 180px;">
-        <title>RencontreImmo</title>
+        <title>Rencontre-immo-services</title>
         <!-- Bootstrap CSS -->
         <link rel="stylesheet" href="css/bootstrap.css">
         <link rel="stylesheet" href="vendors/linericon/style.css">
@@ -114,7 +114,7 @@
             	<nav class="navbar navbar-expand-lg navbar-light">
 					<div class="container">
 						<!-- Brand and toggle get grouped for better mobile display -->
-						<a class="navbar-brand logo_h" href="index.html"><img src="img/logo_immos.png" alt="" style="width: 200px;"><img src="img/logo_immos.png" alt="" style="width: 200px;"></a>
+						<a class="navbar-brand logo_h" href="accueil"><img src="img/logo_immos.png" alt="" style="width: 200px;"><img src="img/logo_immos.png" alt="" style="width: 200px;"></a>
 						<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 							<span class="icon-bar"></span>
 							<span class="icon-bar"></span>
@@ -204,11 +204,11 @@
 							<center> <div class="fleche">Que voulez-vous ? cliquez ici <br> <br><img src="img/fleche.png" alt="" style="width: 20px; height: 35px; "></div> </center>
 								<div class="home_item">
                                     <center>
-                                    <a class="banner_btn" href="form-vente" style="background: #db6d27; color: white;font-size: 12px;">Pour Vendre ou faire louer un immobilier</a></center>
+                                    <a class="banner_btn" href="form-vente" style="background: #db6d27; color: white;font-size: 12px;">Pour Vendre ou faire louer un bien immobilier</a></center>
 								</div> 
 								<div class="home_item">
                                     <center>
-									<a class="banner_btn" href="buy-immo" style="background: #db6d27; color: white;font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pour acheter un immobilier&nbsp;&nbsp;&nbsp;&nbsp;</a></center>
+									<a class="banner_btn" href="buy-immo" style="background: #db6d27; color: white;font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pour acheter un bien immobilier&nbsp;&nbsp;&nbsp;&nbsp;</a></center>
 								</div>
 
                                 <div class="home_item">
@@ -218,7 +218,7 @@
 									<a class="banner_btn" href="techni-immo" style="background: #db6d27; color: white;font-size: 12px;">Pour besoin de services/emplois/Business</a>
 								</div>
 								<div class="home_item">
-									<a class="banner_btn" href="rent-immo" style="background: #db6d27; color: white;font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pour louer un immobilier&nbsp;&nbsp;&nbsp;&nbsp;</a>
+									<a class="banner_btn" href="rent-immo" style="background: #db6d27; color: white;font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pour louer un bien immobilier&nbsp;&nbsp;&nbsp;&nbsp;</a>
 								</div>
                                 <div class="home_item">
                                     <a class="banner_btn" href="" style="background: #db6d27; color: white;font-size: 12px;"     style="cursor: pointer" 

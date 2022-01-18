@@ -4,7 +4,7 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="icon" href="img/favicon.png" type="image/png">
+        <link rel="icon" href="img/logo_immos.png" type="image/png">
         <title>RencontreImmo</title>
         <!-- Bootstrap CSS -->
         <link rel="stylesheet" href="css/bootstrap.css">
@@ -64,6 +64,7 @@
     </style>
     </head>
     <body>
+    @csrf
         
         <!--================Header Menu Area =================-->
         <header class="header_area" style="background: url(/immos/public/img/banner/banner.jpg);">
@@ -89,7 +90,7 @@
             	<nav class="navbar navbar-expand-lg navbar-light">
 					<div class="container">
 						<!-- Brand and toggle get grouped for better mobile display -->
-            <a class="navbar-brand logo_h" href="index.html"><img src="img/logo_immos.png" alt="" style="width: 200px;"><img src="img/logo_immos.png" alt="" style="width: 200px;"></a>
+            <a class="navbar-brand logo_h" href="accueil"><img src="img/logo_immos.png" alt="" style="width: 200px;"><img src="img/logo_immos.png" alt="" style="width: 200px;"></a>
 						<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 							<span class="icon-bar"></span>
 							<span class="icon-bar"></span>
@@ -123,7 +124,7 @@
             </div>
         </header>
 
-       <br><br>
+       <br><br><br><br><br><br><br><br>
       <div class="container">
       @if(session()->has('initial'))
         <div class="row" style="">
@@ -222,7 +223,7 @@
           </div>
         </section>
         @endif
-        @if(count(Session::get('techs'))== 0) 
+        @if(count(Session::get('techs'))== 0 && session()->has('notInitial')) 
       
       <div class="alert alert-success" role="alert">
       <h4 class="alert-heading">Pas disponible</h4>

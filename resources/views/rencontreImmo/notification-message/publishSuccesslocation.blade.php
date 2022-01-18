@@ -4,8 +4,8 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="icon" href="img/favicon.png" type="image/png">
-        <title>RencontreImmo</title>
+        <link rel="icon" href="img/logo_immos.png" type="image/png">
+        <title>Rencontre-immo-services</title>
         <!-- Bootstrap CSS -->
         <link rel="stylesheet" href="css/bootstrap.css">
         <link rel="stylesheet" href="vendors/linericon/style.css">
@@ -21,6 +21,7 @@
         <link rel="stylesheet" href="css/breadcrumb.css">
     </head>
     <body>
+    @csrf
         
         <!--================Header Menu Area =================-->
         <header class="header_area" style="background: url(/immos/public/img/banner/banner.jpg);">

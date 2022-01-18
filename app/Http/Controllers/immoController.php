@@ -32,8 +32,8 @@ class immoController extends Controller
     
         $id = session()->get('idPub'); 
         $immo = Immobiliers::updateImmo($id, $ville , $quartier ,$nom,  $prenom, $phone , $superficie , $type, $objet, $description , $prix, $localisation, $rue, $password, $email);
-        return view('rencontreImmo.notification-message.publicSuccessImmo')->with('details', $tech);
-        
+        // dd($immo);
+        return view('rencontreImmo.notification-message.updateimmo')->with('details', $immo);
         }
     
     public static function registerImmo(Request $request) {
@@ -425,7 +425,19 @@ public function search1LImmo(Request $request) {
     
 
 }
-
+public function getImmoById($id) {
+    $immo = Immobiliers::getDetails($id);
+    for($i = 0; $i < count($immo); $i ++) {
+        // tableau de photos
+        $immo[$i]['photos'] = explode(" ", $immo[$i]['photos']);
+    }
+    // dd($immo);
+    session(['idService'=> $id]);
+    session(['phoneService'=> $immo[0]['phone']]);
+    session(['pub'=> $immo]);
+    session(['idPub'=> $id]);
+    return view('rencontreImmo.details.immoDetails')->with('details', $immo);
+    }
 
     public function getImmoByIdm($id) {
     $immo = Immobiliers::getDetails($id);
@@ -440,7 +452,7 @@ public function search1LImmo(Request $request) {
     session(['idPub'=> $id]);
     return view('rencontreImmo.formulaire.vendreImmom');
     }
-
+    
     public function getImmoByIdmt($id) {
         $immo = technicien::getDetails($id);
         for($i = 0; $i < count($immo); $i ++) {
