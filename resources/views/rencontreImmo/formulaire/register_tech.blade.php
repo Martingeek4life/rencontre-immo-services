@@ -467,7 +467,7 @@ button:focus {
                 </div>
                 <div class="tab">
                     <h4>Entrez une vidéo de vos réalisations</h4>
-                    <p><input type="file" placeholder="vos réalisations en videos" oninput="this.className = ''"  name="video" accept="video/*" required></p>
+                    <p><input type="file" max-size="2000" placeholder="vos réalisations en videos" oninput="this.className = ''"  name="video" accept="video/*" required></p>
                 </div>
                 <div class="tab">
                 <h4>Entrez votre mot de passe</h4>
@@ -511,7 +511,7 @@ $(document).ready(function() {
 function onlyNumber()
 {
     var champ=document.getElementById('desc');
-    champ.value=champ.value.replace(/[^A-Za-z]/,'');
+    champ.value=champ.value.replace(/[^A-Za-z]/,' ');
 }
 </script>
     </body>
