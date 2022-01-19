@@ -286,7 +286,7 @@ button:focus {
                 </div>
                 <div class="tab">
                     <h4>Entrez une vidéo de votre immobilier</h4>
-                    <p><input type="file" max-size="2000" required placeholder="votre immobilier en videos" oninput="this.className = ''"  name="video" accept="video/*"></p>
+                    <p><input type="file" max-size="2000" required placeholder="votre immobilier en videos(la video doit avoir une taille de 2 mega)" oninput="this.className = ''"  name="video" accept="video/*"></p>
                 </div>
                 <div class="tab">
                 <h4>Entrez votre mot de passe</h4>
