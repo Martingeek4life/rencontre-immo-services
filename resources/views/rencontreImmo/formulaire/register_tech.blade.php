@@ -466,8 +466,8 @@ button:focus {
                     <p><input type="file" placeholder="vos réalisations en photos" oninput="this.className = ''" max= "5" name="photo[]" accept="image/*" multiple required></p>
                 </div>
                 <div class="tab">
-                    <h4>Entrez une vidéo de vos réalisations</h4>
-                    <p><input type="file" max-size="2000" placeholder="vos réalisations en videos(la video doit avoir une taille de 2 mega)" oninput="this.className = ''"  name="video" accept="video/*" required></p>
+                    <h4>Entrez une vidéo de vos réalisations(la video doit avoir une taille de 2 mega)</h4>
+                    <p><input type="file" max-size="2000" placeholder="vos réalisations en videos" oninput="this.className = ''"  name="video" accept="video/*" required></p>
                 </div>
                 <div class="tab">
                 <h4>Entrez votre mot de passe</h4>
