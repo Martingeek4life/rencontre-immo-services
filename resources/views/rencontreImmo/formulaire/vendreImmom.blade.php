@@ -324,7 +324,7 @@ $(document).ready(function() {
 function onlyNumber()
 {
     var champ=document.getElementById('desc');
-    champ.value=champ.value.replace(/[^A-Za-z]/,'');
+    champ.value=champ.value.replace(/[^A-Za-z]/,' ');
 }
 </script>
     </body>
