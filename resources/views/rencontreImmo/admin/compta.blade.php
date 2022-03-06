@@ -4,33 +4,33 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="icon" href="img/favicon.png" type="image/png">
-        <title>Admin RencontreImmo</title>
+        <link rel="icon" href="http://rencontre-immo-services.herokuapp.com/img/logo_immos.png" type="image/png">
+        <title>Rencontre-immo-services</title>
         <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="/immos/public/css/bootstrap.css">
-        <link rel="stylesheet" href="/immos/public/vendors/linericon/style.css">
-        <link rel="stylesheet" href="/immos/public/css/font-awesome.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/owl-carousel/owl.carousel.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/lightbox/simpleLightbox.css">
-        <link rel="stylesheet" href="/immos/public/vendors/nice-select/css/nice-select.css">
-        <link rel="stylesheet" href="/immos/public/vendors/animate-css/animate.css">
-        <link rel="stylesheet" href="/immos/public/vendors/flaticon/flaticon.css">
+        <link rel="stylesheet" href="css/bootstrap.css">
+        <link rel="stylesheet" href="vendors/linericon/style.css">
+        <link rel="stylesheet" href="css/font-awesome.min.css">
+        <link rel="stylesheet" href="vendors/owl-carousel/owl.carousel.min.css">
+        <link rel="stylesheet" href="vendors/lightbox/simpleLightbox.css">
+        <link rel="stylesheet" href="vendors/nice-select/css/nice-select.css">
+        <link rel="stylesheet" href="vendors/animate-css/animate.css">
+        <link rel="stylesheet" href="vendors/flaticon/flaticon.css">
         <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700" rel="stylesheet">
-        <link rel="stylesheet" href="/immos/public/bower_components/font-awesome/css/font-awesome.min.css">
+        <link rel="stylesheet" href="bower_components/font-awesome/css/font-awesome.min.css">
         <link rel="stylesheet" href="bower_components/font-awesome/css/font-awesome.min.css">
   <!-- Ionicons -->
-  <link rel="stylesheet" href="/immos/public/bower_components/Ionicons/css/ionicons.min.css">
+  <link rel="stylesheet" href="bower_components/Ionicons/css/ionicons.min.css">
   <!-- jvectormap -->
-  <link rel="stylesheet" href="/immos/public/bower_components/jvectormap/jquery-jvectormap.css">
+  <link rel="stylesheet" href="bower_components/jvectormap/jquery-jvectormap.css">
   <!-- Theme style -->
-  <link rel="stylesheet" href="/immos/public/dist/css/AdminLTE.min.css">
+  <link rel="stylesheet" href="dist/css/AdminLTE.min.css">
   <!-- AdminLTE Skins. Choose a skin from the css/skins
        folder instead of downloading all of them to reduce the load. -->
-  <link rel="stylesheet" href="/immos/public/dist/css/skins/_all-skins.min.css">
+  <link rel="stylesheet" href="dist/css/skins/_all-skins.min.css">
         <!-- main css -->
-        <link rel="stylesheet" href="/immos/public/css/style.css">
-        <link rel="stylesheet" href="/immos/public/css/responsive.css">
-        <link rel="stylesheet" href="/immos/public/css/breadcrumb.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/breadcrumb.css">
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet" />
         <style>
         .clignote {
@@ -117,11 +117,15 @@
 
         <div class="container" style="background: #edf1f5;">
         <div class="box-body no-padding">
-              <ul class="nav nav-pills nav-stacked">
-                <li><a href="/immos/public/admin/louer" style="color: #dc3545;"><i class="fa fa-circle-o text-red"></i> maison à louer</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="/immos/public/admin/achat" style="color: #dc3545;"><i class="fa fa-circle-o text-yellow"></i> maison à acheter</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="/immos/public/admin/services" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>services du personnels</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="/immos/public/comptabilite" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>comptabilité</a></li>
+        <ul class="nav nav-pills nav-stacked">
+                <li><a href="{{route('rentImmo')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-red"></i> maison à louer</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="{{route('buyImmo')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-yellow"></i> maison à acheter</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="{{route('tech')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>services du personnels</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="admin/services" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>Messages services</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="admin/louer" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison à louer</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="admin/achat" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison à vendre</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="admin/Terrain" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison terrain</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="{{route('comptabilite')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>comptabilité</a></li>
               </ul>
             </div>
     <div class="row">

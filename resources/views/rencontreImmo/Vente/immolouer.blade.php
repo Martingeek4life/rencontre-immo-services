@@ -136,12 +136,40 @@
                 <label for="list-types" style="color: white; font-size: 20px; font-weight: bold;">type d'immobilier</label>
                 <div class="select-wrap">
                   <span class="icon icon-arrow_drop_down"></span>
-                  <select class="form-control" id="typeselect" name="type" style="display: block; background: white;">
+                  <select class="form-control" id="typeselect" name="type" style="display: block; background: white; height: 48px; width: 250px;" onchange="hideOPtion()">
                           <option value="Appartement">Appartement</option>
                           <option value="Chambre">Chambre</option>
                           <option value="Immeuble">Immeuble</option>
+                          <option value="Studio">Studio</option>
                           <option value="Terrain">Terrain</option>
                       </select>
+                </div>
+              </div>
+              <div class="col-md-3" id="fit1">
+                <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">nombre de salon</label>
+                <div class="select-wrap">
+                <input style="height: 48px; width: 250px;" type= "number"  oninput="this.className = ''" name="salon" min="1">
+                </div>
+              </div>
+
+              <div class="col-md-3" id="fit2">
+                <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">nombre de chambre</label>
+                <div class="select-wrap">
+                <input style="height: 48px; width: 250px;" type= "number"  oninput="this.className = ''" name="chambre" min="1">
+                </div>
+              </div>
+
+              <div class="col-md-3" id="fit3">
+                <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">nombre de cuisine</label>
+                <div class="select-wrap">
+                <input style="height: 48px; width: 250px;" type= "number"  oninput="this.className = ''" name="cuisine" min="1">
+                </div>
+              </div>
+
+              <div class="col-md-3" id="fit4">
+                <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">nombre de douche</label>
+                <div class="select-wrap">
+                <input style="height: 48px; width: 250px;" type= "number"  oninput="this.className = ''" name="douche" min="1">
                 </div>
               </div>
 <!--               <div class="col-md-3">
@@ -155,7 +183,7 @@
                 <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">le pays où se trouve l'immobilier</label>
                 <div class="select-wrap">
                 <span class="icon icon-arrow_drop_down"></span>
-                <select class="form-control" name="pays" id="pays" style="display: block; background: white;">
+                <select class="form-control" name="pays" id="pays" style="display: block; background: white; height: 48px; width: 250px;">
                 <?php foreach(Session::get('pays') as $key=>$value): ?>
                   <option value="<?php echo $value ?>"><?php echo $value ?></option>
                 <?php endforeach; ?>
@@ -166,7 +194,7 @@
                 <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">la ville où se trouve l'immobilier</label>
                 <div class="select-wrap">
                 <span class="icon icon-arrow_drop_down"></span>
-                <select class="form-control" name="ville" id="ville" style="display: block; background: white;">
+                <select class="form-control" name="ville" id="ville" style="display: block; background: white;height: 48px; width: 250px;">
                 <?php foreach(Session::get('ville') as $key=>$value): ?>
                   <option value="<?php echo $value ?>"><?php echo $value ?></option>
                 <?php endforeach; ?>
@@ -177,7 +205,7 @@
                 <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">le quartier où se trouve l'immobilier</label>
                 <div class="select-wrap">
                 <span class="icon icon-arrow_drop_down"></span>
-                <select class="form-control" name="quartier" id="quartier" style="display: block; background: white;">
+                <select class="form-control" name="quartier" id="quartier" style="display: block; background: white;height: 48px; width: 250px;">
  
                   <?php foreach(Session::get('quartier') as $key=>$value): ?>
                   <option value="<?php echo $value ?>"><?php echo $value ?></option>
@@ -189,7 +217,7 @@
                 <label for="offer-types" style="color: white; font-size: 20px; font-weight: bold;">la rue où se trouve l'immobilier</label>
                 <div class="select-wrap">
                 <span class="icon icon-arrow_drop_down"></span>
-                <select class="form-control" name="rue" id="rue" style="display: block; background: white;">
+                <select class="form-control" name="rue" id="rue" style="display: block; background: white;height: 48px; width: 250px;">
 
                   <?php foreach(Session::get('rue') as $key=>$value): ?>
                   <option value="<?php echo $value ?>"><?php echo $value ?></option>
@@ -251,6 +279,32 @@ $('#pays').editableSelect({ effects: 'default' });
 $('#ville').editableSelect({ effects: 'default' });
 $('#quartier').editableSelect({ effects: 'default' });
 $('#rue').editableSelect({ effects: 'default' });
+
+function hideOPtion() {
+    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+        document.getElementById("fit1").style.display = "none";
+        document.getElementById("fit2").style.display = "none";
+        document.getElementById("fit3").style.display = "none";
+        document.getElementById("fit4").style.display = "none";
+    } else {
+        document.getElementById("fit1").style.display = "block";
+        document.getElementById("fit2").style.display = "block";
+        document.getElementById("fit3").style.display = "block";
+        document.getElementById("fit4").style.display = "block";  
+    }
+}
+
+if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+        document.getElementById("fit1").style.display = "none";
+        document.getElementById("fit2").style.display = "none";
+        document.getElementById("fit3").style.display = "none";
+        document.getElementById("fit4").style.display = "none";
+    } else {
+        document.getElementById("fit1").style.display = "block";
+        document.getElementById("fit2").style.display = "block";
+        document.getElementById("fit3").style.display = "block";
+        document.getElementById("fit4").style.display = "block";  
+    }
 </script>
 
 

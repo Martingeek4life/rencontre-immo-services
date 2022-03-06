@@ -131,7 +131,7 @@
           <form method= "get" action= "{{ route('search') }}" onsubmit="show()" class="form-search col-md-12" style="margin-top: -100px;">
           @csrf
             <div class="row  align-items-end">
-              <div class="col-md-3"><br><br><br><br>
+              <div class="col-md-3"><br><br>
                 <label for="list-types" style="color: white; font-size: 20px; font-weight: bold;">Profession/Service recherchée</label>
                 <div class="tab">
                 <span class="icon icon-arrow_drop_down"></span>

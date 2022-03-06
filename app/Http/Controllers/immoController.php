@@ -29,7 +29,13 @@ class immoController extends Controller
         $rue = $request->rue;
         $password = $request->passe;
         $email = $request->email;
-    
+        if($type == "Appartement" || $type == "Immeuble" || $type == "Studio") {
+            $salon = $request->salon;
+            $chambre = $request->chambre;
+            $cuisine = $request->cuisine;
+            $douche = $request->douche;
+            $description = $salon.' '.$chambre.' '.$cuisine.' '.$douche.' '.$description;
+        }
         $id = session()->get('idPub'); 
         $immo = Immobiliers::updateImmo($id, $ville , $quartier ,$nom,  $prenom, $phone , $superficie , $type, $objet, $description , $prix, $localisation, $rue, $password, $email);
         // dd($immo);
@@ -51,6 +57,13 @@ class immoController extends Controller
     $localisation = $request->pays;
     $rue = $request->rue.' ';
     $password = $request->passe;
+    if($type == "Appartement" || $type == "Immeuble" || $type == "Studio") {
+        $salon = $request->salon;
+        $chambre = $request->chambre;
+        $cuisine = $request->cuisine;
+        $douche = $request->douche;
+        $description = $salon.' '.$chambre.' '.$cuisine.' '.$douche.' '.$description;
+    }
 
 
     // upload houses photos
@@ -75,6 +88,34 @@ class immoController extends Controller
     
 	}
 
+
+
+    public static function updateTech(Request $request) {
+        // dd($request->photo1);
+        $ville = $request->ville;
+        $description = $request->description;
+        $profession = $request->type;
+        $nom = $request->nom;
+        $prenom = $request->prenom;
+        $quartier = $request->quartier;
+        $telephone = $request->phone;
+        $localisation = $request->pays;
+        $rue = $request->rue;
+        $password = $request->passe;
+        // dd($password);
+    
+        $id = session()->get('idPub'); 
+        $immo = technicien::updateTech($id, $ville ,$quartier, $rue, $nom,  $prenom, $telephone , $profession, $description, $localisation, $password, $request->email);
+        $tech = technicien::getDetails($immo['id']);
+        for($i = 0; $i < count($tech); $i ++) {
+            // tableau de photos
+            $tech[$i]['photos'] = explode(" ", $tech[$i]['photos']);
+        }
+        // dd($tech);
+        session(['initial' => 0]);
+        return view('rencontreImmo.notification-message.updateTech')->with('details', $tech);
+        
+        }
 
 
     public static function registerTech(Request $request) {
@@ -262,6 +303,7 @@ public static function getCompta() {
         $myMessages = messages::getMessageAll();
         $louer = [];
         $achat = [];
+        $terrain = [];
         $services = [];
         if($type == 'achat') {
             for($i = 0; $i < count($myMessages); $i ++) {
@@ -272,6 +314,17 @@ public static function getCompta() {
                 }
             }
             session(['messages' => $achat]);
+        }
+
+        if($type == 'Terrain') {
+            for($i = 0; $i < count($myMessages); $i ++) {
+                $immo = Immobiliers::getDetails($myMessages[$i]['idService']);
+                // dd($immo);
+                if( (count($immo)) >= 1 && ($immo[0]['type'] == 'Terrain')) {
+                    $terrain[$i] = $myMessages[$i];
+                }
+            }
+            session(['messages' => $terrain]);
         }
 
         if($type == 'louer') {
@@ -299,7 +352,7 @@ public static function getCompta() {
             }
             session(['messages' => $services]);
         }
-        // dd($services);
+        // dd($louer);
 
         return view('rencontreImmo.admin.admin');
     }
@@ -393,11 +446,21 @@ public static function getCompta() {
     }
 
     public function search1BuyImmo(Request $request) {
-
+        $result = [];
+        $j = 0;
         $tech = Immobiliers::Search($request->type, $request->pays, $request->ville, $request->quartier, $request->rue);
         for($i = 0; $i < count($tech); $i ++) {
-        // tableau de photos
-        $tech[$i]['photos'] = explode(" ", $tech[$i]['photos']);
+            // tableau de photos
+            $tech[$i]['photos'] = explode(" ", $tech[$i]['photos']);
+            if($request->salon) {
+                // dd($tech[$i]['description']);
+                $desc = explode(" ", $tech[$i]['description'])[0].explode(" ", $tech[$i]['description'])[1].explode(" ", $tech[$i]['description'])[2].explode(" ", $tech[$i]['description'])[3];
+                $descfont = $request->salon.$request->chambre.$request->cuisine.$request->douche;
+                if($desc === $descfont) {
+                    $result[$j] = $tech[$i];
+                    $j = $j+1;
+                }
+            }
 
         }
     // dd($buyImmo);
@@ -410,11 +473,21 @@ public static function getCompta() {
 }
 
 public function search1LImmo(Request $request) {
-
+    $result = [];
+    $j = 0;
     $tech = Immobiliers::SearchL($request->type, $request->pays, $request->ville, $request->quartier, $request->rue);
     for($i = 0; $i < count($tech); $i ++) {
     // tableau de photos
     $tech[$i]['photos'] = explode(" ", $tech[$i]['photos']);
+    if($request->salon) {
+        // dd($tech[$i]['description']);
+        $desc = explode(" ", $tech[$i]['description'])[0].explode(" ", $tech[$i]['description'])[1].explode(" ", $tech[$i]['description'])[2].explode(" ", $tech[$i]['description'])[3];
+        $descfont = $request->salon.$request->chambre.$request->cuisine.$request->douche;
+        if($desc === $descfont) {
+            $result[$j] = $tech[$i];
+            $j = $j+1;
+        }
+    }
 
     }
 // dd($buyImmo);
@@ -444,13 +517,16 @@ public function getImmoById($id) {
     for($i = 0; $i < count($immo); $i ++) {
         // tableau de photos
         $immo[$i]['photos'] = explode(" ", $immo[$i]['photos']);
+        $desc = $immo[$i]['type'];
+        // dd($desc);
     }
     // dd($immo);
     session(['idService'=> $id]);
     session(['phoneService'=> $immo[0]['phone']]);
     session(['pub'=> $immo]);
     session(['idPub'=> $id]);
-    return view('rencontreImmo.formulaire.vendreImmom');
+
+    return view('rencontreImmo.formulaire.vendreImmom')->with('details', $desc);;
     }
     
     public function getImmoByIdmt($id) {

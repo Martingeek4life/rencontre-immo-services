@@ -263,10 +263,29 @@ button:focus {
                           <option value="Appartement">Appartement</option>
                           <option value="Chambre">Chambre</option>
                           <option value="Immeuble">Immeuble</option>
+                          <option value="Studio">studio</option>
                           <option value="Terrain">Terrain</option>
                       </select>
                     </p>
                 </div>
+                @if($details === "Appartement" || $details === "Immeuble" || $details === "Studio")
+                <div class="tab" id="fit1">
+                    <h4>Entrez le nombre de salon</h4>
+                    <p><input type= "number" placeholder="nombre de salon" oninput="this.className = ''" name="salon" min="1" value='<?php echo explode(" ",$value['description'])[0] ?>'></p>
+                </div>
+                <div class="tab" id="fit2">
+                    <h4>Entrez le nombre de chambres</h4>
+                    <p><input type= "number" placeholder="le nombre de chambres" oninput="this.className = ''" name="chambre" min="1" value='<?php echo explode(" ",$value['description'])[1] ?>'></p>
+                </div>
+                <div class="tab" id="fit3">
+                    <h4>Entrez le nombre de cuisines</h4>
+                    <p><input type= "number" placeholder="le nombre de cuisines" oninput="this.className = ''" name="cuisine" min="1" value='<?php echo explode(" ",$value['description'])[2] ?>'></p>
+                </div>
+                <div class="tab" id="fit4">
+                    <h4>Entrez le nombre de douches</h4>
+                    <p><input type= "number" placeholder="le nombre de douches" oninput="this.className = ''" name="douche" min="1" value='<?php echo explode(" ",$value['description'])[3] ?>'></p>
+                </div>
+                @endif
                 <div class="tab">
                     <h4>objet</h4>
                     <p>
@@ -278,7 +297,7 @@ button:focus {
                 </div>
                 <div class="tab">
                     <h4>faites une description de votre immobilier</h4>
-                    <p><textarea class="form-control" id="desc" name="description" placeholder="Decrivez votre immobilier" required id="Description" onkeyup="onlyNumber();"><?php echo $value['description'] ?></textarea></p>
+                    <p><textarea class="form-control" id="desc" name="description" placeholder="Decrivez votre immobilier" required id="Description" onkeyup="onlyNumber();"><?php echo explode(" ",$value['description'])[4] ?></textarea></p>
                 </div>
                 <div class="tab">
                 <h4>Entrez votre mot de passe</h4>
@@ -320,6 +339,31 @@ $(document).ready(function() {
         }
     });
 });
+function hideOPtion() {
+    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+        document.getElementById("fit1").style.display = "none";
+        document.getElementById("fit2").style.display = "none";
+        document.getElementById("fit3").style.display = "none";
+        document.getElementById("fit4").style.display = "none";
+    } else {
+        document.getElementById("fit1").style.display = "block";
+        document.getElementById("fit2").style.display = "block";
+        document.getElementById("fit3").style.display = "block";
+        document.getElementById("fit4").style.display = "block";  
+    }
+}
+
+if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+        document.getElementById("fit1").style.display = "none";
+        document.getElementById("fit2").style.display = "none";
+        document.getElementById("fit3").style.display = "none";
+        document.getElementById("fit4").style.display = "none";
+    } else {
+        document.getElementById("fit1").style.display = "block";
+        document.getElementById("fit2").style.display = "block";
+        document.getElementById("fit3").style.display = "block";
+        document.getElementById("fit4").style.display = "block";  
+    }
 
 function onlyNumber()
 {

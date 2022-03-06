@@ -183,7 +183,7 @@
             <div class="bg-white widget border rounded">
             <?php foreach($details as $key=>$value): ?>
               <h3 class="h4 text-black widget-title mb-3">Description</h3>
-              <p>{{ $value['description'] }}</p>
+              <p>{{ explode(" ", $value['description'])[0]}} salon(s), {{ explode(" ", $value['description'])[1]}} chambre(s), {{ explode(" ", $value['description'])[2]}} cuisine(s), {{ explode(" ", $value['description'])[3]}} douche(s), {{ explode(" ", $value['description'])[4]}}</p>
               <?php endforeach; ?>
             </div>
               

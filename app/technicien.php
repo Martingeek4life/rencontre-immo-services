@@ -32,6 +32,26 @@ class technicien extends Model
         $tech = json_decode($tech, true);
         return $tech;
     }
+
+    public static function updateTech($id, $ville , $quartier ,$nom,  $prenom, $phone , $type, $description , $localisation, $rue, $password, $email) {
+        $buyImmo = technicien::find($id);
+        $buyImmo->ville = $ville;
+        $buyImmo->localisation = $localisation;
+        $buyImmo->quartier = $quartier;
+        $buyImmo->nom = $nom;
+        $buyImmo->prenom = $prenom;
+        $buyImmo->telephone = $phone;
+        $buyImmo->profession = $type; 
+        $buyImmo->description = $description;
+        $buyImmo->rue = $rue;
+        $buyImmo->password = $password;
+        $buyImmo->email = $email;
+        // dd($buyImmo);
+        $immo = $buyImmo;
+        $buyImmo->save();
+        // dd($buyImmo);
+        return $immo;
+    }
     public static function getTech() {
         $buyImmo = technicien::orderBy('created_at', 'DESC')->get();
         return $buyImmo;

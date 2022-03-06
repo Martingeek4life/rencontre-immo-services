@@ -4,21 +4,21 @@
         <!-- Required meta tags -->
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-        <link rel="icon" href="img/favicon.png" type="image/png">
-        <title>Admin RencontreImmo</title>
+        <link rel="icon" href="http://rencontre-immo-services.herokuapp.com/img/logo_immos.png" type="image/png">
+        <title>Rencontre-immo-services</title>
         <!-- Bootstrap CSS -->
-        <link rel="stylesheet" href="/immos/public/css/bootstrap.css">
-        <link rel="stylesheet" href="/immos/public/vendors/linericon/style.css">
-        <link rel="stylesheet" href="/immos/public/css/font-awesome.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/owl-carousel/owl.carousel.min.css">
-        <link rel="stylesheet" href="/immos/public/vendors/lightbox/simpleLightbox.css">
-        <link rel="stylesheet" href="/immos/public/vendors/nice-select/css/nice-select.css">
-        <link rel="stylesheet" href="/immos/public/vendors/animate-css/animate.css">
-        <link rel="stylesheet" href="/immos/public/vendors/flaticon/flaticon.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/css/bootstrap.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/vendors/linericon/style.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/css/font-awesome.min.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/vendors/owl-carousel/owl.carousel.min.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/vendors/lightbox/simpleLightbox.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/vendors/nice-select/css/nice-select.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/vendors/animate-css/animate.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/vendors/flaticon/flaticon.css">
         <!-- main css -->
-        <link rel="stylesheet" href="/immos/public/css/style.css">
-        <link rel="stylesheet" href="/immos/public/css/responsive.css">
-        <link rel="stylesheet" href="/immos/public/css/breadcrumb.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/css/style.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/css/responsive.css">
+        <link rel="stylesheet" href="http://www.rencontre-immos-services.cm/css/breadcrumb.css">
         <link href="https://maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" rel="stylesheet" />
         <style>
         .clignote {
@@ -106,10 +106,14 @@
         <div class="container" style="background: #edf1f5;">
         <div class="box-body no-padding">
               <ul class="nav nav-pills nav-stacked">
-                <li><a href="/immos/public/admin/louer" style="color: #dc3545;"><i class="fa fa-circle-o text-red"></i> maison à louer</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="/immos/public/admin/achat" style="color: #dc3545;"><i class="fa fa-circle-o text-yellow"></i> maison à acheter</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="/immos/public/admin/services" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>services du personnels</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="/immos/public/comptabilite" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>comptabilité</a></li>
+                <li><a href="{{route('rentImmo')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-red"></i> maison à louer</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="{{route('buyImmo')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-yellow"></i> maison à acheter</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="{{route('tech')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>services du personnels</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="services" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>Messages services</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="louer" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison à louer</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="achat" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison à vendre</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="Terrain" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison terrain</a></li>&nbsp;&nbsp;&nbsp;
+                <li><a href="{{route('comptabilite')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>comptabilité</a></li>
               </ul>
             </div>
     <div class="row">

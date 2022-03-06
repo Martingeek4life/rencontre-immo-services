@@ -49,6 +49,7 @@ Route::get('/register-tech', function () {
 
 Route::post('/user-add-immo', 'immoController@registerImmo')->name('addImmo');
 Route::post('/update-immo', 'immoController@updateImmo')->name('addImmom');
+Route::post('/update-immot', 'immoController@updateTech')->name('addImmomt');
 
 Route::post('/user-add-tech', 'immoController@registerTech')->name('addtech');
 
