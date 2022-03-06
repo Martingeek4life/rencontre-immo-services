@@ -8,7 +8,7 @@ class technicien extends Model
 {
     // technicien model
 
-    protected $table = "techniciens";
+    protected $table = "technicien";
     protected $fillable = [
             "ville", "quartier", "rue", "nom" ,"prenom", "telephone", "profession", "description", "localisation", "photos", "video", "password", "email"
         ];

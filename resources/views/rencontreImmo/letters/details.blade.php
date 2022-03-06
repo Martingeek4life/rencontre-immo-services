@@ -821,7 +821,7 @@
                 </div>
                 <center>
               <div class="email-body">
-                <p style="color: black;">Salut Monsieur {{Session::get('nom')}},</p>
+                <p style="color: black;">Salut Monsieur/Madame {{Session::get('nom')}},</p>
                 <br>
                 <p style="color: black;">Je me nomme {{ $value['nomClient'] }} et suis {{ $value['professionClient'] }}. <br> Mon contact est {{ $value['phoneClient'] }}</p>
                 <br>

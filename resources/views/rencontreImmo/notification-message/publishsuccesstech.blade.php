@@ -151,7 +151,7 @@
           </div>
         </div>
 		<div class="col-lg-8">
-		<h4 class="alert-heading">Votre service a été publié avec succès!</h4>
+		<h4 class="alert-heading">Votre annonce a été publiée avec succès! sa validité est de 30 jours. Passé ce delais vous etes tenu de la renouveller.</h4>
             <a href="accueil" style="color: #fd7e14;"><i class="fa fa-arrow-left" aria-hidden="true"></i>
             Retour à l'accueil</a>
             <div>

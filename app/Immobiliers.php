@@ -8,7 +8,7 @@ class Immobiliers extends Model
 {
     // Immobilier Model logic
 
-    protected $table = "Immobilierss";
+    protected $table = "Immobiliers";
     protected $fillable = [
             "ville", "quartier", "nom", "prenom", "phone", "superficie", "type", "objet", "description", "prix", "photos","localisation", "rue", "video", "password", "email"
         ];
