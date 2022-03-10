@@ -155,6 +155,7 @@ class immoController extends Controller
     }
 
 
+    
     public static function getRentImmo(){
         $buyImmo = Immobiliers::getRentImmo();
         // dd()
@@ -418,6 +419,54 @@ public static function getCompta() {
         return view('rencontreImmo.Vente.tech');
     }
 
+
+
+    public static function getTechM() {
+        $buyImmo = technicien::getTech();
+        // dd()
+        session(['initial'=> 0]);
+        session()->forget('notInitial');
+        $pays = technicien::getPays();
+        for($i = 0; $i < count($pays); $i ++) {
+            // tableau de photos
+            $pays[$i] = $pays[$i]['localisation'];
+        }
+
+        $ville = technicien::getVille();
+        for($i = 0; $i < count($ville); $i ++) {
+            // tableau de photos
+            $ville[$i] = $ville[$i]['ville'];
+        }
+
+        $quartier = technicien::getQuartier();
+        for($i = 0; $i < count($quartier); $i ++) {
+            // tableau de photos
+            $quartier[$i] = $quartier[$i]['quartier'];
+        }
+
+
+        $rue = technicien::getRue();
+        for($i = 0; $i < count($rue); $i ++) {
+            // tableau de photos
+            $rue[$i] = $rue[$i]['rue'];
+        }
+        $profession = technicien::getProfession();
+        for($i = 0; $i < count($profession); $i ++) {
+            // tableau de photos
+            $profession[$i] = $profession[$i]['profession'];
+        }
+        // dd($pays);
+        session(['type' => $profession]);
+        session(['pays' => $pays]);
+        session(['ville' => $ville]);
+        session(['quartier' => $quartier]);
+        session(['rue' => $rue]);
+        session(['rue' => $rue]);
+        session(['techs' => $buyImmo]);
+        return view('rencontreImmo.Vente.magasin');
+    }
+
+
     public static function sendMessage(Request $request) {
         $idService = $request->session()->get('idService');
         $phoneService = $request->session()->get('phoneService');
@@ -453,7 +502,7 @@ public static function getCompta() {
             // tableau de photos
             $tech[$i]['photos'] = explode(" ", $tech[$i]['photos']);
             if($request->salon) {
-                // dd($tech[$i]['description']);
+                dd($tech[$i]['description']);
                 $desc = explode(" ", $tech[$i]['description'])[0].explode(" ", $tech[$i]['description'])[1].explode(" ", $tech[$i]['description'])[2].explode(" ", $tech[$i]['description'])[3];
                 $descfont = $request->salon.$request->chambre.$request->cuisine.$request->douche;
                 if($desc === $descfont) {

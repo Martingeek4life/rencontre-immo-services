@@ -311,16 +311,6 @@ button:focus {
                           <option value="Comptable">Comptable</option>
                           <option value="Enseignant-Comptabilité">Enseignant Comptabilité</option>
                         </optgroup>
-                        <optgroup label="Commerce">
-                        <option value="super-marché">super-marché</option>
-                          <option value="Magasin">Magasin</option>
-                          <option value="Boutique">Boutique</option>
-                          <option value="Boulangerie">Boulangerie</option>
-                          <option value="Alimentation">Alimentation</option>
-                          <option value="quincallerie">quincallerie</option>
-                          <option value="Pressing">Pressing</option>
-                          <option value="Librairie">Librairie</option>
-                        </optgroup>
                         <optgroup label="Droit-justice">
                           <option value="Magistrat Droit-justice">Magistrat</option>
                           <option value="Avocat Droit-justice">Avocat</option>
@@ -466,11 +456,11 @@ button:focus {
                     <p><input type="file" placeholder="vos réalisations en photos" oninput="this.className = ''" max= "5" name="photo[]" accept="image/*" multiple required></p>
                 </div>
                 <div class="tab">
-                    <h4>Entrez une vidéo de vos réalisations(la video doit avoir une taille de 2 mega)</h4>
-                    <p><input type="file" max-size="2000" placeholder="vos réalisations en videos" oninput="this.className = ''"  name="video" accept="video/*" required></p>
+                    <h4>Entrez une vidéo de vos réalisations</h4>
+                    <p><input type="file" placeholder="vos réalisations en videos" oninput="this.className = ''"  name="video" accept="video/*" required></p>
                 </div>
                 <div class="tab">
-                <h4>Entrez votre mot de passe</h4>
+                <h4>Entrez votre mot de passe pour ouvrir votre compte afin de le visiter</h4>
                   <div class="tab" id="show_hide_password">
                     <input class="form-control" type="password" name="passe" required>
                     <div class="input-group-addon">

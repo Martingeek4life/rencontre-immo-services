@@ -302,11 +302,11 @@ button:focus {
                     <p><input type="file" required placeholder="votre immobilier en photos" oninput="this.className = ''" max= "5" name="photo[]" accept="image/*" multiple></p>
                 </div>
                 <div class="tab">
-                    <h4>Entrez une vidéo de votre immobilier(la video doit avoir une taille de 2 mega)</h4>
-                    <p><input type="file" max-size="2000" required placeholder="votre immobilier en videos" oninput="this.className = ''"  name="video" accept="video/*"></p>
+                    <h4>Entrez une vidéo de votre immobilier</h4>
+                    <p><input type="file"  required placeholder="votre immobilier en videos" oninput="this.className = ''"  name="video" accept="video/*"></p>
                 </div>
                 <div class="tab">
-                <h4>Entrez votre mot de passe</h4>
+                <h4>Entrez votre mot de passe pour ouvrir votre compte afin de le visiter</h4>
                   <div class="input-group" id="show_hide_password">
                     <input class="form-control" type="password" name="passe" required>
                     <div class="input-group-addon">

@@ -47,6 +47,10 @@ Route::get('/register-tech', function () {
     return view('rencontreImmo.formulaire.register_tech');
 });
 
+Route::get('/magasin-reg', function () {
+    return view('rencontreImmo.formulaire.register_magasin');
+});
+
 Route::post('/user-add-immo', 'immoController@registerImmo')->name('addImmo');
 Route::post('/update-immo', 'immoController@updateImmo')->name('addImmom');
 Route::post('/update-immot', 'immoController@updateTech')->name('addImmomt');
@@ -55,6 +59,7 @@ Route::post('/user-add-tech', 'immoController@registerTech')->name('addtech');
 
 Route::get('/buy-immo', 'immoController@getBuyImmo')->name('buyImmo');
 Route::get('/techni-immo', 'immoController@getTech')->name('tech');
+Route::get('/magasin-immo', 'immoController@getTechM')->name('magasin');
 Route::post('/send-message', 'immoController@sendMessage')->name('message');
 Route::post('/login', 'immoController@login')->name('login');
 
