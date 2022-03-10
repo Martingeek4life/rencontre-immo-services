@@ -223,7 +223,7 @@
 									<a class="banner_btn" href="magasin-immo" style="background: #db6d27; color: white;font-size: 12px;">visitez les magasin/super-marché/boutique</a>
 								</div>
 								<div class="home_item">
-									<a class="banner_btn" href="magasin-reg" style="background: #db6d27; color: white;font-size: 12px;">faire connaitre mon magasin/super-marché/boutique</a>
+									<a class="banner_btn" href="magasin-reg" style="background: #db6d27; color: white;font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;faire connaitre mon magasin/super-marché/boutique&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</a>
 								</div>            
 								<div class="home_item">
 									<a class="banner_btn" href="rent-immo" style="background: #db6d27; color: white;font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pour louer un bien immobilier&nbsp;&nbsp;&nbsp;&nbsp;</a>
