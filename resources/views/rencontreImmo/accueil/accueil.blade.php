@@ -220,10 +220,10 @@
 
 
 								<div class="home_item">
-									<a class="banner_btn" href="magasin-immo" style="background: #db6d27; color: white;font-size: 12px;">visiter un etablissement commercial</a>
+									<a class="banner_btn" href="magasin-immo" style="background: #db6d27; color: white;font-size: 12px;">visitez les magasin/super-marché/boutique</a>
 								</div>
 								<div class="home_item">
-									<a class="banner_btn" href="magasin-reg" style="background: #db6d27; color: white;font-size: 12px;">publier un etablissement commercial</a>
+									<a class="banner_btn" href="magasin-reg" style="background: #db6d27; color: white;font-size: 12px;">publiez un magasin/super-marché/boutiqu</a>
 								</div>            
 								<div class="home_item">
 									<a class="banner_btn" href="rent-immo" style="background: #db6d27; color: white;font-size: 12px;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pour louer un bien immobilier&nbsp;&nbsp;&nbsp;&nbsp;</a>
