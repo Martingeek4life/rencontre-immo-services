@@ -208,7 +208,7 @@ button:focus {
         <div class="col-md-8">
             <form id="regForm">
             @csrf
-                <h1 id="register">Faites votre établissement commercial connaitre </h1>
+                <h1 id="register">Faites connaitre votre établissement commercial</h1>
                 <!-- <div class="all-steps" id="all-steps"> <span class="step"><i class="fa fa-user"></i></span> <span class="step"><i class="fa fa-map-marker"></i></span> <span class="step"><i class="fa fa-shopping-bag"></i></span> <span class="step"><i class="fa fa-car"></i></span> <span class="step"><i class="fa fa-spotify"></i></span> <span class="step"><i class="fa fa-mobile-phone"></i></span> </div> -->
                 <div class="tab">
                     <h4>Entrez votre nom</h4>
@@ -244,7 +244,7 @@ button:focus {
                     <p><input placeholder="Votre e-mail" oninput="this.className = ''" name="email" required  id="desc" onkeyup="onlyNumber();"></p>
                 </div>
                 <div class="tab">
-                    <h4>Entrez l'etablissement commercial proposé</h4>
+                    <h4>Entrez le type d'etablissement commercial proposé</h4>
                     <p>
                     <select class="form-control" id="typeselect" name="type" style="display: block; background: white;" required>>
                         <optgroup label="Commerce">

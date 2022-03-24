@@ -136,7 +136,7 @@
                 <label for="list-types" style="color: white; font-size: 20px; font-weight: bold;">type d'immobilier</label>
                 <div class="select-wrap">
                   <span class="icon icon-arrow_drop_down"></span>
-                  <select class="form-control" id="typeselect" name="type" style="display: block; background: white;" onchange="hideOPtion()">
+                  <select class="form-control" id="typeselect" name="type" style="display: block; background: white;" onchange="hideOPtion()" value="Appartement">
                           <option value="Appartement">Appartement</option>
                           <option value="Chambre">Chambre</option>
                           <option value="Immeuble">Immeuble</option>
@@ -293,18 +293,6 @@ function hideOPtion() {
         document.getElementById("fit4").style.display = "block";  
     }
 }
-
-if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
-        document.getElementById("fit1").style.display = "none";
-        document.getElementById("fit2").style.display = "none";
-        document.getElementById("fit3").style.display = "none";
-        document.getElementById("fit4").style.display = "none";
-    } else {
-        document.getElementById("fit1").style.display = "block";
-        document.getElementById("fit2").style.display = "block";
-        document.getElementById("fit3").style.display = "block";
-        document.getElementById("fit4").style.display = "block";  
-    }
 </script>
 
 

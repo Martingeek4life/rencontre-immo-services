@@ -159,7 +159,7 @@
                     <div class="tab-pane fade active show" id="inbox" aria-labelledby="inbox-tab" role="tabpanel">
                         <div>
                             <div class="row p-4 no-gutters align-items-center">
-                            <p style="color: red;">Dans le cadre de la promotion lancée par Rencontre-Immos-services, vous êtes exonéré  des frais y afférent. Soit 25 FCFA ou 0.038 Euro.</p>
+                            <p style="color: red;">Dans le cadre de la promotion lancée par Rencontre-Immos-services, vous êtes exonéré  des frais y afférent. Soit 50 FCFA ou 0.076 Euro.</p>
                             @if(Session::get('new')== 1)
                                 <div class="col-sm-12 col-md-6">
                                     <h3 class="font-light mb-0 clignote"><i class="ti-email mr-2"></i>Du nouveau dans votre boite à lettre</h3>

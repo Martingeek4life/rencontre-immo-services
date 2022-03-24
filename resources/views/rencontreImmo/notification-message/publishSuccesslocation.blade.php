@@ -83,7 +83,7 @@
         <br><br><br><br><br><br><br><br>
   <div class="alert alert-success" role="alert">
   <h4 class="alert-heading">Immobilier publié avec succès!</h4>
-  <p>votre immobilier a été publié avec succès dans l'espace vente ! votre immobilier a une periode de validité de 30 jours. Passer ce delais il ne sera plus visible sur la plateforme</p>
+  <p>votre immobilier a été publié avec succès dans l'espace vente ! votre immobilier a une periode de validité de 14 jours. Passer ce delais il ne sera plus visible sur la plateforme</p>
   <hr>
   <a href="rent-immo">OK</a>
 </div>

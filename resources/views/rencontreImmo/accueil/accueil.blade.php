@@ -190,7 +190,11 @@
 </div>
         <!--================Home Banner Area =================-->
         <section class="home_banner_area" id="home_area">
+
             <div class="banner_inner">
+              <center><video  controls id="vid" muted  width="420" height="240">
+                <source src="{{asset('photos_house/Spot_Guy1.mp4')}}" type="video/mp4">
+                </video></center>
 				<div class="container">
 					<div class="row">
 						<div class="col-lg-8 responsiveText" >
@@ -249,7 +253,21 @@
 
         
         <!--================End Footer Area =================-->
-        
+        <script>
+            document.querySelector("#vid").play();
+
+            // document.querySelector("#vid").muted = false;
+            setTimeout(() => {
+            const box = document.getElementById('vid');
+
+            // 👇️ removes element from DOM
+            box.style.display = 'none';
+
+            // 👇️ hides element (still takes up space on page)
+            // box.style.visibility = 'hidden';
+            }, 30000); 
+        </script>
+
         <!-- Optional JavaScript -->
         <!-- jQuery first, then Popper.js, then Bootstrap JS -->
         <script src="js/jquery-3.2.1.min.js"></script>

@@ -156,7 +156,7 @@
           <button class="btn text-white btn-block rounded-0" style="background: #db6d27;" onclick="viewPhone()">cliquez ici pour le contacter en urgence</button><br><br>
           <button class="btn text-white btn-block rounded-0" style="background: #db6d27;" onclick="viewMsg()">cliquez pour lui laisser un message</button>
           <div style="color: black; display: none;" id="num">
-        <p style="color: red;">Dans le cadre de la promotion lancée par Rencontre-Immos-services, vous êtes exonéré  des frais y afférent. Soit 25 FCFA ou 0.038 Euro.</p>
+        <p style="color: red;">Dans le cadre de la promotion lancée par Rencontre-Immos-services, vous êtes exonéré  des frais y afférent. Soit 50 FCFA ou 0.076 Euro.</p>
           <strong>contactez-le au: {{ $value['telephone'] }} ou par email: {{ $value['email'] }}<strong>
           <div class="row no-gutters mt-5">
                 <div class="col-12">

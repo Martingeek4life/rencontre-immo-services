@@ -195,7 +195,7 @@
 </div>          
           
           <div style="color: black; display: none;" id="num">
-        <p style="color: red;">Dans le cadre de la promotion lancée par Rencontre-Immos-services, vous êtes exonéré  des frais y afférent. Soit 25 FCFA ou 0.038 Euro.</p>
+        <p style="color: red;">Dans le cadre de la promotion lancée par Rencontre-Immos-services, vous êtes exonéré  des frais y afférent. Soit 50 FCFA ou 0.076 Euro.</p>
           <strong>contactez-le au: {{ $value['phone'] }} ou par email: {{ $value['email'] }}<strong>
           <div class="row no-gutters mt-5">
                 <div class="col-12">
