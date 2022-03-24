@@ -160,7 +160,11 @@
           <div class="bg-white widget border rounded">
             <?php foreach($details as $key=>$value): ?>
               <h3 class="h4 text-black widget-title mb-3">Description</h3>
+              @if( $value['type'] == 'Terrain' || $value['type'] == 'Chambre')
+              <p>{{ $value['description'] }}</p>
+              @else
               <p>{{ explode(" ", $value['description'])[0]}} salon(s), {{ explode(" ", $value['description'])[1]}} chambre(s), {{ explode(" ", $value['description'])[2]}} cuisine(s), {{ explode(" ", $value['description'])[3]}} douche(s), {{ explode(" ", $value['description'])[4]}}</p>
+              @endif
               <?php endforeach; ?>
           </div>
           <button class="btn text-white btn-block rounded-0" style="background: #db6d27" onclick="viewPhone()">cliquez ici pour le contacter en urgence</button><br><br>
