@@ -250,7 +250,7 @@ button:focus {
                 <div class="tab">
                     <h4>Entrez le type d'immobilier</h4>
                     <p>
-                      <select class="form-control" id="typeselect" name="type" required onchange="hideOPtion()">
+                      <select class="form-control" id="typeselect" name="type" onchange="hideOPtion()" value="Appartement">
                           <option value="Appartement">Appartement</option>
                           <option value="Chambre">Chambre</option>
                           <option value="Immeuble">Immeuble</option>
