@@ -85,7 +85,14 @@
                 margin-top: 10px;
             }
         }
-
+        video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+    object-position: center center;
+  top: 0;
+  left: 0;
+}
         </style>
     </head>
     <body>
@@ -192,10 +199,10 @@
         <section class="home_banner_area" id="home_area">
 
             <div class="banner_inner">
-              <center><video  controls id="vid" muted  width="420" height="240">
+              <center><video  controls id="vid" preload="auto"  width="420" height="240">
                 <source src="{{asset('photos_house/Spot_Guy1.mp4')}}" type="video/mp4">
                 </video></center>
-				<div class="container">
+				<div class="container" id="corps">
 					<div class="row">
 						<div class="col-lg-8 responsiveText" >
 							<div>
@@ -254,8 +261,9 @@
         
         <!--================End Footer Area =================-->
         <script>
-            document.querySelector("#vid").play();
 
+            document.querySelector("#vid").play();
+            document.getElementById("corps").style.display =  "none";
             // document.querySelector("#vid").muted = false;
             setTimeout(() => {
             const box = document.getElementById('vid');
@@ -272,11 +280,12 @@
 
             // 👇️ removes element from DOM
             box.style.display = 'none';
-            box.muted = true;
+            
+            document.getElementById("corps").style.display =  "block";
 
             // 👇️ hides element (still takes up space on page)
             // box.style.visibility = 'hidden';
-            }, 30000);
+            }, 32000);
 
         </script>
 
