@@ -199,7 +199,7 @@
         <section class="home_banner_area" id="home_area">
 
             <div class="banner_inner">
-              <center><video  controls id="vid" preload="auto"  width="420" height="240">
+              <center><video  controls id="vid" preload="auto"  width="420" height="240" onended="end()">
                 <source src="{{asset('photos_house/Spot_Guy1.mp4')}}" type="video/mp4">
                 </video></center>
 				<div class="container" id="corps">
@@ -265,28 +265,12 @@
             document.querySelector("#vid").play();
             document.getElementById("corps").style.display =  "none";
             // document.querySelector("#vid").muted = false;
-            setTimeout(() => {
-            const box = document.getElementById('vid');
-
-            // 👇️ removes element from DOM
-            box.style.display = 'none';
-
-            // 👇️ hides element (still takes up space on page)
-            // box.style.visibility = 'hidden';
-            }, 30000);
-
-            setTimeout(() => {
-            const box = document.getElementById('vid');
-
-            // 👇️ removes element from DOM
-            box.style.display = 'none';
-            
-            document.getElementById("corps").style.display =  "block";
-
-            // 👇️ hides element (still takes up space on page)
-            // box.style.visibility = 'hidden';
-            }, 32000);
-
+            function end() {
+                const box = document.getElementById('vid');
+                box.style.display = 'none';
+                box.muted = true;
+                document.getElementById("corps").style.display =  "block";
+            }
         </script>
 
         <!-- Optional JavaScript -->
