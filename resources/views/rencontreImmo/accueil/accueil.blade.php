@@ -265,7 +265,19 @@
 
             // 👇️ hides element (still takes up space on page)
             // box.style.visibility = 'hidden';
-            }, 30000); 
+            }, 30000);
+
+            setTimeout(() => {
+            const box = document.getElementById('vid');
+
+            // 👇️ removes element from DOM
+            box.style.display = 'none';
+            box.muted = true;
+
+            // 👇️ hides element (still takes up space on page)
+            // box.style.visibility = 'hidden';
+            }, 30000);
+
         </script>
 
         <!-- Optional JavaScript -->
