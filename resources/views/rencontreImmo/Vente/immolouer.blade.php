@@ -281,7 +281,7 @@ $('#quartier').editableSelect({ effects: 'default' });
 $('#rue').editableSelect({ effects: 'default' });
 
 function hideOPtion() {
-    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" || document.getElementById('typeselect').value === "Immeuble") {
         document.getElementById("fit1").style.display = "none";
         document.getElementById("fit2").style.display = "none";
         document.getElementById("fit3").style.display = "none";
@@ -294,7 +294,7 @@ function hideOPtion() {
     }
 }
 
-if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" || document.getElementById('typeselect').value === "Immeuble") {
         document.getElementById("fit1").style.display = "none";
         document.getElementById("fit2").style.display = "none";
         document.getElementById("fit3").style.display = "none";

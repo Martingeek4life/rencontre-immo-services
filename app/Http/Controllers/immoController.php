@@ -57,7 +57,7 @@ class immoController extends Controller
     $localisation = $request->pays;
     $rue = $request->rue.' ';
     $password = $request->passe;
-    if($type == "Appartement" || $type == "Immeuble" || $type == "Studio") {
+    if($type == "Appartement" || $type == "Studio") {
         $salon = $request->salon;
         $chambre = $request->chambre;
         $cuisine = $request->cuisine;
@@ -252,15 +252,18 @@ class immoController extends Controller
             session(['nom' => $techUser[0]['nom']]);
         }
         if( (count($immoUser)) >= 1 || ( count($techUser)) >= 1 ) {
+            session(['loggedAs' => $login]);
             $myMessages = messages::getMessage($login);
+            $cpt = 0;
             for($j = 0; $j < count($myMessages); $j ++) {
                 if( $myMessages[$j]['etat'] == 0) {
                     // dd($myMessages[$j]['etat']);
-                    session(['new' => 1]);
-                    
-
+                    $cpt = $cpt + 1;
                 }
                 
+            }
+            if($cpt > 0) {
+                session(['new' => 1]);
             }
             session(['messages' => $myMessages]);
             
@@ -362,6 +365,24 @@ public static function getCompta() {
         $message = messages::getDetails($id);
         // dd($message);
         $update = messages::updateEtat($id);
+
+        $login = session()->get('loggedAs');
+        $myMessages = messages::getMessage($login);
+        $cpt = 0;
+        for($j = 0; $j < count($myMessages); $j ++) {
+            if( $myMessages[$j]['etat'] == 0) {
+                // dd($myMessages[$j]['etat']);
+                $cpt = $cpt + 1;
+            }
+            
+        }
+        if($cpt > 0) {
+            session()->put('new', 1);
+        } else {
+            session()->put('new', 0);
+        }
+        session()->put('messages', $myMessages);
+
         session(['detailsMessage' => $message]);
         return redirect('letters');
     }

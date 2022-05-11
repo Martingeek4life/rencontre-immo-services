@@ -90,7 +90,7 @@
             	<nav class="navbar navbar-expand-lg navbar-light">
 					<div class="container">
 						<!-- Brand and toggle get grouped for better mobile display -->
-            <a class="navbar-brand logo_h" href="accueil"><img src="img/logo_immos.png" alt="" style="width: 200px;"><img src="img/logo_immos.png" alt="" style="width: 200px;"></a>
+            <a class="navbar-brand logo_h" href="accueil"><img src="http://rencontre-immo-services.herokuapp.com/img/logo_immos.png" alt="" style="width: 200px;"><img src="http://rencontre-immo-services.herokuapp.com/img/logo_immos.png" alt="" style="width: 200px;"></a>
 						<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 							<span class="icon-bar"></span>
 							<span class="icon-bar"></span>
@@ -281,7 +281,7 @@ $('#quartier').editableSelect({ effects: 'default' });
 $('#rue').editableSelect({ effects: 'default' });
 
 function hideOPtion() {
-    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" || document.getElementById('typeselect').value === "Immeuble") {
         document.getElementById("fit1").style.display = "none";
         document.getElementById("fit2").style.display = "none";
         document.getElementById("fit3").style.display = "none";

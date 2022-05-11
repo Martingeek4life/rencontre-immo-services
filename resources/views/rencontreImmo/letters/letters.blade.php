@@ -119,7 +119,7 @@
 						<!-- Collect the nav links, forms, and other content for toggling -->
 						<div class="collapse navbar-collapse offset" id="navbarSupportedContent">
 							<ul class="nav navbar-nav menu_nav ml-auto">
-								<li class="nav-item active"><a class="nav-link" href="index.html">Accueil</a></li>
+								<li class="nav-item active"><a class="nav-link" href="{{route('accueil')}}" >Accueil</a></li>
 								<!-- <li class="nav-item"><a class="nav-link" href="about-us.html">About</a></li> 
 								<li class="nav-item submenu dropdown">
 									<a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Pages</a>
@@ -160,7 +160,7 @@
                         <div>
                             <div class="row p-4 no-gutters align-items-center">
                             <p style="color: red;">Dans le cadre de la promotion lancée par Rencontre-Immos-services, vous êtes exonéré  des frais y afférent. Soit 50 FCFA ou 0.076 Euro.</p>
-                            @if(Session::get('new')== 1)
+                            @if(Session::get('new') == 1)
                                 <div class="col-sm-12 col-md-6">
                                     <h3 class="font-light mb-0 clignote"><i class="ti-email mr-2"></i>Du nouveau dans votre boite à lettre</h3>
                                 </div>
@@ -196,21 +196,18 @@
                                                 </div>
                                             </td>
                                             <!-- star -->
-                                            <td><i class="fa fa-star"></i></td>
-                                            <!-- User -->
+                                            @if($value['etat'] == 0)
                                             <td>
-                                                <span class="" style="color: #007bff;">{{ $value['nomClient'] }}</span>
+                                            <span class="" style="color: #007bff;">{{ $value['nomClient'] }}</span>
                                             </td>
-                                            <!-- Message -->
-<!--                                             <td>
-                                                <a class="link" href="javascript: void(0)">
-                                                    <span class="badge badge-pill text-white font-medium badge-danger mr-2">Business</span>
-                                                    <span class="text-dark">Urgent je souhaite vous contacter</span>
-                                                </a>
-                                            </td> -->
-                                            <!-- Attachment -->
-                                           <!--  <td><i class="fa fa-paperclip text-muted"></i></td> -->
-                                            <!-- Time -->
+
+                                            @endif
+                                            <!-- User -->
+                                            @if($value['etat'] == 1)
+                                            <td>
+                                                <span class="" style="color: black;">{{ $value['nomClient'] }}</span>
+                                            </td>
+                                            @endif
                                             <td class="text-muted"><a  href="{{asset('message-détails/'.$value['id'])}}" class="btn btn-primary" style="color: white;">Ouvrir</a></td>
                                         </tr>
                                         <?php endforeach; ?>

@@ -344,7 +344,7 @@ $(document).ready(function() {
     });
 });
 function hideOPtion() {
-    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
+    if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" || document.getElementById('typeselect').value === "Immeuble") {
         document.getElementById("fit1").style.display = "none";
         document.getElementById("fit2").style.display = "none";
         document.getElementById("fit3").style.display = "none";
@@ -356,18 +356,6 @@ function hideOPtion() {
         document.getElementById("fit4").style.display = "block";  
     }
 }
-
-if(document.getElementById("typeselect").value === "Terrain" || document.getElementById('typeselect').value === "Chambre" ) {
-        document.getElementById("fit1").style.display = "none";
-        document.getElementById("fit2").style.display = "none";
-        document.getElementById("fit3").style.display = "none";
-        document.getElementById("fit4").style.display = "none";
-    } else {
-        document.getElementById("fit1").style.display = "block";
-        document.getElementById("fit2").style.display = "block";
-        document.getElementById("fit3").style.display = "block";
-        document.getElementById("fit4").style.display = "block";  
-    }
 
 
 function onlyNumber()
