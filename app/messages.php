@@ -24,7 +24,7 @@ class messages extends Model
         return $message;
     }
     public static function getMessage($login){
-        $messages = messages::where('phoneService', $login)->get();
+        $messages = messages::where('phoneService', $login)->orderBy('created_at', 'DESC')->get();
         return $messages;
     }
 
