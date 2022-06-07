@@ -200,7 +200,12 @@
 
             <div class="banner_inner">
               <center><video  controls id="vid" preload="auto"  width="420" height="240" onended="end()">
+              @if(Session::get('audio') == 1)
+              <source src="{{asset('photos_house/audio_guy_peguy.mpga')}}" type="video/mp4">
+                @else
                 <source src="{{asset('photos_house/Spot_Guy1.mp4')}}" type="video/mp4">
+
+                @endif
                 </video></center>
 				<div class="container" id="corps">
 					<div class="row">

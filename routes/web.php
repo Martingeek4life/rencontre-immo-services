@@ -78,3 +78,6 @@ Route::get('tech-détails/{id}','immoController@gettechById')->name('tech-détai
 // Route::get('immo-détails/{id}','immoController@getImmoById')->name('immo-détails');
 Route::get('message-détailsAdmin/{id}','immoController@getMessageByIdAdmin')->name('message-détailsAdmin');
 Route::get('message-détails/{id}','immoController@getMessageById')->name('message-détails');
+
+// audio
+Route::get('version/audio', 'immoController@getAudio')->name('audio');

@@ -636,6 +636,9 @@ public function getImmoById($id) {
 
     return view('rencontreImmo.details.tech-détails')->with('details', $immo);
     }
-
+    public function getAudio() {
+        session(['audio'=> 1]);
+        return redirect('/');
+    }
 
 }
