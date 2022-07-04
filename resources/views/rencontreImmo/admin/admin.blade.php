@@ -104,18 +104,6 @@
         <br><br><br><br><br><br>
 
         <div class="container" style="background: #edf1f5;">
-        <div class="box-body no-padding">
-              <ul class="nav nav-pills nav-stacked">
-                <li><a href="{{route('rentImmo')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-red"></i> maison à louer</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="{{route('buyImmo')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-yellow"></i> maison à acheter</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="{{route('tech')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>services du personnels</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="services" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>Messages services</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="louer" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison à louer</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="achat" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison à vendre</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="Terrain" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>messages maison terrain</a></li>&nbsp;&nbsp;&nbsp;
-                <li><a href="{{route('comptabilite')}}" style="color: #dc3545;"><i class="fa fa-circle-o text-light-blue"></i>comptabilité</a></li>
-              </ul>
-            </div>
     <div class="row">
         <div class="col-md-12">
             <div class="card">

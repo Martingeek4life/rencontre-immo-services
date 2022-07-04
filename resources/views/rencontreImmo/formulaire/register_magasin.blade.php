@@ -211,33 +211,33 @@ button:focus {
                 <h1 id="register">Faites connaitre votre établissement commercial</h1>
                 <!-- <div class="all-steps" id="all-steps"> <span class="step"><i class="fa fa-user"></i></span> <span class="step"><i class="fa fa-map-marker"></i></span> <span class="step"><i class="fa fa-shopping-bag"></i></span> <span class="step"><i class="fa fa-car"></i></span> <span class="step"><i class="fa fa-spotify"></i></span> <span class="step"><i class="fa fa-mobile-phone"></i></span> </div> -->
                 <div class="tab">
-                    <h4>Entrez votre nom</h4>
+                    <h4>Entrez le nom de votre etablissement</h4>
                     <p> <input placeholder="Votre Nom..." oninput="this.className = ''" name="nom" required id="desc" onkeyup="onlyNumber();"></p>
                 </div>
-                <div class="tab">
+                <div class="tab" style="display: none">
                     <h4>Entrez votre prenom</h4>
                     <p><input placeholder="Votre prenom" oninput="this.className = ''" name="prenom" required  id="desc" onkeyup="onlyNumber();"></p>
                 </div>
                 <div class="tab">
                     <h4>Entrez le Pays</h4>
-                    <p><input placeholder="Votre Pays" oninput="this.className = ''" name="pays" required  id="desc" onkeyup="onlyNumber();"></p>
+                    <p><input placeholder="le Pays" oninput="this.className = ''" name="pays" required  id="desc" onkeyup="onlyNumber();"></p>
                 </div>
                 
                 <div class="tab">
                     <h4>Entrez la ville</h4>
-                    <p><input placeholder="Votre ville" oninput="this.className = ''" name="ville" required id="desc" onkeyup="onlyNumber();"></p>
+                    <p><input placeholder="le ville" oninput="this.className = ''" name="ville" required id="desc" onkeyup="onlyNumber();"></p>
                 </div>
                 <div class="tab">
                     <h4>Entrez le Quartier</h4>
-                    <p><input placeholder="Votre quartier" oninput="this.className = ''" name="quartier" required id="desc" onkeyup="onlyNumber();"></p>
+                    <p><input placeholder="le quartier" oninput="this.className = ''" name="quartier" required id="desc" onkeyup="onlyNumber();"></p>
                 </div>
                 <div class="tab">
                     <h4>Entrez la Rue</h4>
-                    <p><input placeholder="Votre Rue" oninput="this.className = ''" name="rue" required  id="desc" onkeyup="onlyNumber();"></p>
+                    <p><input placeholder="la Rue" oninput="this.className = ''" name="rue" required  id="desc" onkeyup="onlyNumber();"></p>
                 </div>
                 <div class="tab">
-                    <h4>Entrez votre telephone</h4>
-                    <p><input type= "number" placeholder="Votre telephone" oninput="this.className = ''" name="phone" required  id="desc" onkeyup="onlyNumber();"></p>
+                    <h4>Entrez le telephone de service</h4>
+                    <p><input type= "number" placeholder="le telephone de service" oninput="this.className = ''" name="phone" required  id="desc" onkeyup="onlyNumber();"></p>
                 </div>
                 <div class="tab">
                     <h4>Entrez votre e-mail</h4>

@@ -23,6 +23,10 @@ Route::get('/accueil', function () {
     return view('rencontreImmo.accueil.accueil');
 })->name('accueil');
 
+Route::get('/comptabilite', function () {
+    return view('rencontreImmo.admin.administrateur');
+});
+
 Route::get('/conditions', function () {
     return view('rencontreImmo.notification-message.condition');
 })->name('conditions');
@@ -32,7 +36,7 @@ Route::get('/contact', function () {
 })->name('contact');
 
 Route::get('/admin/{type}', 'immoController@getMessage')->name('admin');
-Route::get('/comptabilite', 'immoController@getCompta')->name('comptabilite');
+// Route::get('/comptabilite', 'immoController@getCompta')->name('comptabilite');
 
 Route::get('/letters', function () {
     return view('rencontreImmo.letters.details');
@@ -75,6 +79,7 @@ Route::get('immo-modift/{id}','immoController@getImmoByIdmt')->name('immo-modift
 
 Route::get('immo-détails1/{id}','immoController@getImmo1ById')->name('immo-détails1');
 Route::get('tech-détails/{id}','immoController@gettechById')->name('tech-détails');
+Route::get('tech-détailsAdmin/{id}','immoController@gettechByIdAdmin')->name('tech-détailsAdmin');
 // Route::get('immo-détails/{id}','immoController@getImmoById')->name('immo-détails');
 Route::get('message-détailsAdmin/{id}','immoController@getMessageByIdAdmin')->name('message-détailsAdmin');
 Route::get('message-détails/{id}','immoController@getMessageById')->name('message-détails');

@@ -318,6 +318,7 @@ public static function getCompta() {
                 }
             }
             session(['messages' => $achat]);
+            session(['serv' => 0]);
         }
 
         if($type == 'Terrain') {
@@ -329,6 +330,7 @@ public static function getCompta() {
                 }
             }
             session(['messages' => $terrain]);
+            session(['serv' => 0]);
         }
 
         if($type == 'louer') {
@@ -339,6 +341,7 @@ public static function getCompta() {
                 }
             }
             session(['messages' => $louer]);
+            session(['serv' => 0]);
         }
 
         if($type == 'services') {
@@ -355,6 +358,7 @@ public static function getCompta() {
 
             }
             session(['messages' => $services]);
+            session(['serv' => 1]);
         }
         // dd($louer);
 
@@ -636,6 +640,21 @@ public function getImmoById($id) {
 
     return view('rencontreImmo.details.tech-détails')->with('details', $immo);
     }
+
+    public function gettechByIdAdmin($id) {
+        $immo = technicien::getDetails($id);
+        for($i = 0; $i < count($immo); $i ++) {
+            // tableau de photos
+            $immo[$i]['photos'] = explode(" ", $immo[$i]['photos']);
+        }
+        // dd($immo);
+        session(['idService'=> $id]);
+        session(['phoneService'=> $immo[0]['telephone']]);
+    
+        return view('rencontreImmo.details.tech-detailsAdmin')->with('details', $immo);
+        }
+
+
     public function getAudio() {
         session(['audio'=> 1]);
         return redirect('/');
