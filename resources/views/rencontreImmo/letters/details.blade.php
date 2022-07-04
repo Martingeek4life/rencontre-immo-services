@@ -830,12 +830,11 @@
                 <p style="color: black;"><strong>cordialement</strong>,<br> {{ $value['nomClient'] }}</p>
               </div>
               @if(Session::get('serv') == 1)
-               <a href="{{asset('tech-détailsAdmin/'.$value['idService'])}}"> Cliquez ici pour voir le profils de Mr {{Session::get('nom')}} {{ $value['idService'] }} </a>
+               <a href="{{asset('tech-détailsAdmin/'.$value['idService'])}}"> Cliquez ici pour voir le profils du prestataire de service sollicité </a>
                @endif
             </div>
             </center>
               </div>
-
           </div>
             
         </div>
